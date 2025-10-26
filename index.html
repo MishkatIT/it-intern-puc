@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>PUC Student Dashboard</title>
+</head>
+<body style="margin:0; font-family: Arial, sans-serif; background-color: #f4f7f9; color:#333;">
+
+<main style="max-width: 500px; margin: 50px auto; padding: 20px;">
+  
+  <!-- Login Section -->
+  <section id="login-section" style="background-color:#fff; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.1); padding:30px;">
+    <h1 style="text-align:center; margin-bottom:20px; color:#2c3e50;">Student Login</h1>
+    <form id="login-form" style="display:flex; flex-direction:column; gap:15px;">
+      
+      <label for="program" style="font-weight:bold;">Program</label>
+      <select id="program" required style="padding:10px; border-radius:5px; border:1px solid #ccc;">
+        <option value="">Loading programs...</option>
+      </select>
+
+      <label for="username" style="font-weight:bold;">Username</label>
+      <input id="username" type="text" required style="padding:10px; border-radius:5px; border:1px solid #ccc;" />
+
+      <label for="password" style="font-weight:bold;">Password</label>
+      <input id="password" type="password" required style="padding:10px; border-radius:5px; border:1px solid #ccc;" />
+
+      <label for="device" style="font-weight:bold;">Device</label>
+      <input id="device" type="text" value="web" style="padding:10px; border-radius:5px; border:1px solid #ccc;" />
+
+      <button type="submit" style="padding:12px; background-color:#3498db; color:#fff; border:none; border-radius:5px; cursor:pointer; font-weight:bold; transition: background-color 0.3s;">
+        Login
+      </button>
+      <div id="login-msg" class="msg" style="color:red; font-size:14px; text-align:center;"></div>
+    </form>
+  </section>
+
+  <!-- Dashboard Section -->
+  <section id="dashboard-section" class="hidden" style="margin-top:30px; background-color:#fff; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.1); padding:20px;">
+    <div class="topbar" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+      <h2 style="margin:0; color:#2c3e50;">Student Dashboard</h2>
+      <button id="logout-btn" style="padding:8px 15px; background-color:#e74c3c; color:#fff; border:none; border-radius:5px; cursor:pointer; font-weight:bold; transition: background-color 0.3s;">
+        Logout
+      </button>
+    </div>
+    <div id="student-info" style="padding:10px; background-color:#ecf0f1; border-radius:5px;">Loading...</div>
+  </section>
+
+</main>
+
+<script type="module" src="js/login.js"></script>
+<script type="module" src="js/dashboard.js"></script>
+</body>
+</html>
